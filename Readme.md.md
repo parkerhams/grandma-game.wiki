@@ -4,4 +4,4 @@ _Weekend at Grandma's_ is a VR puzzle game where the goal is to set up your gran
 # Information
 [Home](https://github.com/parkerhams/grandma-game)
 
-[Process Documenation](https://github.com/parkerhams/grandma-game/wiki/Process-Journal)
+[Process Journal](https://github.com/parkerhams/grandma-game/wiki/Process-Journal)
