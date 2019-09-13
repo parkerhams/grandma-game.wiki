@@ -6,6 +6,7 @@ This week, we all met and established our plans for the game. We designated offi
 * CRT TV prototype model
 * Full character sketch and turnaround
 * Fully colored character art
+
 **Design:**
 * Physical prototype
 * 
