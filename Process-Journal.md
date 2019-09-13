@@ -9,7 +9,7 @@ This week, we all met and established our plans for the game. We designated offi
 
 **Design:**
 * Physical prototype
-* 
+* Dramatic Question worksheet filled out
 **Programming:**
 * 
  
