@@ -10,7 +10,14 @@ This week, we all met and established our plans for the game. We designated offi
 **Design:**
 * Physical prototype
 * Dramatic Question worksheet filled out
+
 **Programming:**
 * 
  
 **Week 2 - 9-13-19**
+
+**Art:**
+
+**Design:**
+
+**Programming:**
