@@ -25,5 +25,5 @@ This week, we all met and established our plans for the game. We designated offi
 **Art:**
 
 **Design:**
-
+* Wrote draft of Grandma dialogue
 **Programming:**
